@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cylinder Surface Area Calculator</title>
+  <style>
+    body{
+        background-color: beige;
+        text-align: center;
+    }
+    #divinput{
+        background-color: aquamarine;
+        max-width: 300px;
+        padding: 20px;
+        margin: 8px auto;
+        border-radius: 5px;
+    }
+    #divinput button{
+        margin: 8px auto;
+        text-align: center;
+        font-size: medium;
+    }
+    #divresult{
+        background-color: aquamarine;
+        max-width: 300px;
+        padding: 5px;
+        margin: 8px auto;
+        border-radius: 5px;
+        text-align: center;
+    }
+  </style>
+  <script>
+    function calculateSurfaceArea() {
+        // Convert input to number
+      var radius = parseFloat(prompt("enter radius of cylinder"));
+      var height = parseFloat(prompt("enter height of cylinder"));
+      var result=2*3.14*radius*height; 
+
+      // Display result on page
+      document.getElementById("result").innerHTML =result;
+    }
+  </script>
+</head>
+<body>
+    
+    <h1>Calculate Surface Area Of Cylinder</h1>
+    <div id="divinput">
+        <button onclick="calculateSurfaceArea()">start calculating</button>
+    </div>
+    <div id="divresult">
+        <h2>Result :</h2>
+        <h2 id="result"></h2>
+    </div>
+  
+</body>
+</html>
